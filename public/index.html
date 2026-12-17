@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RBVIV Systems — Special Situations, Odd-Lot Tender &amp; Treasury Float Command Center</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"RBVIV Systems Special Situations Command Center","author":{"@type":"Organization","name":"RBVIV Systems","email":"ops@rbviv-x402.workers.dev","url":"https://github.com/raybv-iv"},"applicationCategory":"FinanceApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+</head>
+<body>
+<main>
+  <h1>RBVIV Systems — Special Situations, SEC Odd-Lot &amp; Float Command Center</h1>
+  <p>Maintained by RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv). Client-side SEC Rule 13e-4(h)(5) odd-lot non-proration verifier &amp; statutory compliance desk.</p>
+  <div class="card">
+    <h2>SEC Schedule TO-I Odd-Lot Tender Calculator (Preloaded: NASDAQ: SEER $40M Tender, Exp. Dec 29, 2026)</h2>
+    <div class="grid">
+      <div><label for="shQty">Shares to Tender (&lt;=99)</label><input id="shQty" type="number" value="99" /></div>
+      <div><label for="otherQty">Other Accounts Same SSN</label><input id="otherQty" type="number" value="0" /></div>
+      <div><label for="askPx">Entry / Ask Price ($)</label><input id="askPx" type="number" step="0.01" value="1.93" /></div>
+      <div><label for="floorPx">Tender Floor ($)</label><input id="floorPx" type="number" step="0.01" value="2.05" /></div>
+      <div><label for="ceilPx">Tender Ceiling ($)</label><input id="ceilPx" type="number" step="0.01" value="2.35" /></div>
+      <div><label for="brokerSel">Execution Broker</label><select id="brokerSel"><option value="FIDELITY">Fidelity ($0 Reorg Fee)</option><option value="IBKR">Interactive Brokers ($0 Reorg Fee)</option><option value="ETRADE">E*TRADE ($38 Fee - Blocked)</option></select></div>
+    </div>
+    <button id="evalBtn" type="button">Evaluate Odd-Lot Arbitrage</button>
+    <div class="grid" style="margin-top:16px">
+      <div><label>Gate Status</label><div id="oddStatus" class="kpi" style="font-size:16px">APPROVED_GUARANTEED_FLOOR</div></div>
+      <div><label>Capital Outlay</label><div id="oddOutlay" class="kpi">$191.07</div></div>
+      <div><label>Guaranteed Net Floor PnL</label><div id="oddFloor" class="kpi">$11.88</div></div>
+      <div><label>Max Ceiling Net PnL</label><div id="oddCeil" class="kpi">$41.58</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Active Statutory &amp; Regulatory Guardrails</h2>
+    <table>
+      <thead><tr><th>Statute / Rule</th><th>Enforcement Invariant</th></tr></thead>
+      <tbody>
+        <tr><td>17 CFR § 240.13e-4(h)(5)</td><td>Aggregate beneficial ownership across all accounts under one SSN/TIN must remain &lt;= 99 shares; blocks $38-$39 reorganization-fee brokers.</td></tr>
+        <tr><td>S.C. Code Ann. § 30-2-50</td><td>Hard-blocks outbound mail/email solicitation sourced from South Carolina state/county agency portals; routes SC inbound traffic strictly via SEO calculators.</td></tr>
+        <tr><td>S.C. Code Ann. § 27-18-360 &amp; § 33-49-460(F)-(G)</td><td>Enforces &gt;=24-month state escheatment delay; routes B2B recovery to exempt electric co-op patronage credits and 10%-cap TXSB/SCB opt-out bankruptcy courts.</td></tr>
+        <tr><td>19 CFR § 111.36(b)</td><td>Packages CBP IEEPA CAPE CSV &amp; 19 U.S.C. § 1313 drawback tooling strictly as flat-fee B2B diagnostic software with zero customs-broker fee splitting.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <footer>RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv)</footer>
+</main>
+<script src="assets/engine.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
