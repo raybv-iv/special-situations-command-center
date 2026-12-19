@@ -2,10 +2,12 @@
   "ucp_version": "2026-12",
   "merchant": {
     "name": "RBVIV Systems",
-    "contact": "ops@rbviv-x402.workers.dev",
+    "contact": "https://github.com/raybv-iv",
+    "intake_url": "https://github.com/raybv-iv/special-situations-command-center/issues",
     "repo_slug": "raybv-iv/special-situations-command-center",
     "llms_txt_path": "/llms.txt",
-    "ucp_manifest_path": "/.well-known/ucp.json"
+    "ucp_manifest_path": "/.well-known/ucp.json",
+    "zero_pii": true
   },
   "agent_protocols": [
     "UCP-1.0",
@@ -16,29 +18,27 @@
   "catalog": [
     {
       "sku": "rbviv-special-situations-command-center-interactive-preview",
-      "name": "RBVIV Systems \u2014 SEC Rule 13e-4 Odd-Lot & Event Arbitrage Command Center (Interactive Web & Thin-Client Preview)",
+      "name": "RBVIV Systems \u2014 SEC Rule 13e-4 Odd-Lot & Special Situations Command Center (Interactive Web Preview)",
       "price": "0.00",
       "currency": "USD",
       "availability": "InStock",
-      "endpoint": "https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/"
+      "endpoint": "https://raybv-iv.github.io/special-situations-command-center/"
     },
     {
-      "sku": "rbviv-x402-mcp-per-call",
-      "name": "RBVIV x402 Regulatory & Storefront Verification MCP Call",
+      "sku": "rbviv-special-situations-command-center-mcp-call",
+      "name": "RBVIV Systems \u2014 SEC Rule 13e-4 Odd-Lot & Special Situations Command Center (Metered x402 MCP Call)",
       "price": "0.015",
       "currency": "USD",
       "availability": "InStock",
-      "settlement": "x402-base-usdc",
       "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
     },
     {
-      "sku": "rbviv-apify-ppe-batch-auditor",
-      "name": "RBVIV Automated Batch Storefront & Regulatory PPE Auditor",
-      "price": "0.05",
+      "sku": "rbviv-special-situations-command-center-apify-batch",
+      "name": "RBVIV Systems \u2014 SEC Rule 13e-4 Odd-Lot & Special Situations Command Center (Apify PPE Batch)",
+      "price": "0.025",
       "currency": "USD",
       "availability": "InStock",
-      "settlement": "apify-pay-per-event",
-      "endpoint": "https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor"
+      "endpoint": "https://apify.com/rbviv-systems/sec-special-situations-arbitrage"
     }
   ]
 }
