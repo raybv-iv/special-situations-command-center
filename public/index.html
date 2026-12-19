@@ -1,443 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Special Situations EDGAR & COT Catalyst Command Center | RBVIV Systems</title>
-  <meta name="description" content="Size odd-lot tender proration spreads, Form 10-12B spin-off catalysts, and CFTC COT positioning extremes before consensus."/>
-  <link rel="canonical" href="https://raybv-iv.github.io/special-situations-command-center/"/>
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg"/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:title" content="Special Situations EDGAR & COT Catalyst Command Center | RBVIV Systems"/>
-  <meta property="og:description" content="Size odd-lot tender proration spreads, Form 10-12B spin-off catalysts, and CFTC COT positioning extremes before consensus."/>
-  <meta property="og:url" content="https://raybv-iv.github.io/special-situations-command-center/"/>
-  <meta property="og:image" content="https://raybv-iv.github.io/special-situations-command-center/og-card.svg"/>
-  <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Special Situations EDGAR & COT Catalyst Command Center | RBVIV Systems"/>
-  <meta name="twitter:description" content="Size odd-lot tender proration spreads, Form 10-12B spin-off catalysts, and CFTC COT positioning extremes before consensus."/>
-  <meta name="twitter:image" content="https://raybv-iv.github.io/special-situations-command-center/og-card.svg"/>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RBVIV Systems — Special Situations, Odd-Lot Tender &amp; Treasury Float Command Center</title>
+  <link rel="stylesheet" href="assets/styles.css" />
   <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"RBVIV Systems Special Situations Command Center","author":{"@type":"Organization","name":"RBVIV Systems","email":"https://github.com/raybv-iv","url":"https://github.com/raybv-iv"},"applicationCategory":"FinanceApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+  <meta name="rbviv-studio-contact" content="https://github.com/raybv-iv">
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Special Situations EDGAR & COT Catalyst Command Center",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, Cloud API, MCP, Apify Store",
-  "url": "https://raybv-iv.github.io/special-situations-command-center/",
-  "image": "https://raybv-iv.github.io/special-situations-command-center/og-card.svg",
-  "description": "Size odd-lot tender proration spreads, Form 10-12B spin-off catalysts, and CFTC COT positioning extremes before consensus.",
-  "provider": {
-    "@type": "Organization",
-    "name": "RBVIV Systems",
-    "url": "https://github.com/raybv-iv",
-    "email": "ops@rbviv-x402.workers.dev"
-  },
-  "offers": [
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@type": "Offer",
-      "name": "Live Base USDC x402 Single API Verification",
-      "price": "0.015",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "url": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/special-situations/ev-score"
+      "@type": "Question",
+      "name": "How does SEC Rule 13e-4(h)(5) odd-lot priority work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under 17 CFR 240.13e-4(h)(5), issuer tender offers may grant proration exemption to beneficial holders owning fewer than 100 shares (99 or fewer)."
+      }
     },
     {
-      "@type": "Offer",
-      "name": "Apify Store 1-Click Batch Audit (b9zfiNp3oGRTzIfG7)",
-      "price": "0.025",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "url": "https://console.apify.com/actors/b9zfiNp3oGRTzIfG7/input"
-    },
-    {
-      "@type": "Offer",
-      "name": "Turnkey Fixed-Fee Enterprise Implementation",
-      "lowPrice": "1500",
-      "highPrice": "3500",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "url": "https://raybv-iv.github.io/special-situations-command-center/agent-readiness.html"
+      "@type": "Question",
+      "name": "What statutory notice applies to South Carolina recording references?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Public property-record notices cite S.C. Code Ann. 30-2-50 regarding permissible public-record use and zero prohibited commercial solicitation."
+      }
     }
   ]
 }
-  </script>
-  <style>
-    :root {
-      --bg: #070b14;
-      --panel: #0f172a;
-      --panel-2: #111c33;
-      --border: #1e293b;
-      --accent: #38bdf8;
-      --accent-2: #22d3ee;
-      --danger: #f87171;
-      --ok: #34d399;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 0 0 132px 0;
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at 15% 0%, #0c2744 0%, var(--bg) 52%);
-      color: var(--text);
-      line-height: 1.55;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 44px; }
-    .topbar {
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
-      padding-bottom: 20px; border-bottom: 1px solid var(--border); flex-wrap: wrap;
-    }
-    .brand { display: flex; align-items: center; gap: 14px; }
-    .float-emblem { animation: floatPrism 4.2s ease-in-out infinite; display: inline-flex; }
-    @keyframes floatPrism {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4px); }
-    }
-    .badge {
-      display: inline-block; padding: 5px 11px; border-radius: 999px;
-      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.38);
-      color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
-    }
-    .nav-links { display: flex; gap: 14px; font-size: 14px; font-weight: 600; }
-    .hero { margin: 26px 0 24px; }
-    .hero h1 { font-size: clamp(28px, 4vw, 42px); margin: 12px 0 10px; line-height: 1.15; }
-    .hero p { color: var(--muted); font-size: 17px; max-width: 820px; margin: 0; }
-    .preset-bar {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
-      padding: 16px 18px; margin-bottom: 22px;
-    }
-    .preset-header {
-      font-size: 13px; font-weight: 700; color: var(--accent); text-transform: uppercase;
-      letter-spacing: 0.05em; margin-bottom: 10px;
-    }
-    .preset-pills { display: flex; flex-wrap: wrap; gap: 10px; }
-    .preset-pill {
-      cursor: pointer; border: 1px solid #334155; background: #162238; color: var(--text);
-      padding: 9px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
-      transition: all 0.16s ease;
-    }
-    .preset-pill:hover, .preset-pill.active {
-      background: rgba(56, 189, 248, 0.18); border-color: var(--accent); color: #e0f2fe;
-    }
-    .preset-note { margin-top: 10px; font-size: 13px; color: var(--muted); }
-    .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; }
-    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
-    .card {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 22px;
-    }
-    .card h2 { margin: 0 0 16px; font-size: 19px; }
-    .control { margin-bottom: 18px; }
-    .control-top { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 7px; }
-    .control input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
-    .control input[type="number"] {
-      width: 110px; background: #09101f; border: 1px solid #334155; color: var(--text);
-      border-radius: 8px; padding: 5px 8px; font-size: 14px; font-weight: 700; text-align: right;
-    }
-    .kpi-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
-    .kpi { background: #09101f; border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
-    .kpi .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
-    .kpi .val { font-size: 26px; font-weight: 800; margin-top: 6px; }
-    .kpi .val.danger { color: var(--danger); }
-    .kpi .val.ok { color: var(--ok); }
-    .roi-box {
-      background: #091326; border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 14px;
-      padding: 16px; margin-bottom: 16px;
-    }
-    .roi-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
-    .roi-mult {
-      background: rgba(52, 211, 153, 0.16); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.4);
-      padding: 3px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
-    }
-    .bar-row { margin-bottom: 10px; }
-    .bar-meta { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 4px; color: #cbd5e1; }
-    .track { width: 100%; height: 11px; background: #1e293b; border-radius: 999px; overflow: hidden; }
-    .fill-risk { height: 100%; width: 100%; background: linear-gradient(90deg, #ef4444, #f97316); }
-    .fill-api { height: 100%; width: 2%; min-width: 6px; background: var(--accent); }
-    .copy-btn {
-      width: 100%; cursor: pointer; background: linear-gradient(90deg, #0284c7, #0ea5e9);
-      border: none; color: #fff; font-weight: 700; font-size: 14.5px; padding: 12px 16px;
-      border-radius: 12px; transition: opacity 0.15s ease;
-    }
-    .copy-btn:hover { opacity: 0.93; }
-    .sticky-drawer {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-      background: rgba(7, 11, 20, 0.95); backdrop-filter: blur(10px);
-      border-top: 1px solid rgba(56, 189, 248, 0.35); padding: 12px 16px;
-    }
-    .drawer-inner {
-      max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
-    }
-    @media (max-width: 820px) {
-      body { padding-bottom: 210px; }
-      .drawer-inner { grid-template-columns: 1fr; }
-    }
-    .cta-path {
-      display: flex; flex-direction: column; justify-content: center;
-      padding: 10px 14px; border-radius: 11px; border: 1px solid #1e293b;
-      background: #0f172a; color: var(--text); text-decoration: none !important;
-      transition: border-color 0.15s ease, transform 0.15s ease;
-    }
-    .cta-path:hover { border-color: var(--accent); transform: translateY(-1px); }
-    .cta-path.primary { background: linear-gradient(135deg, #082f49, #0c4a6e); border-color: var(--accent); }
-    .cta-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); font-weight: 700; }
-    .cta-title { font-size: 13.5px; font-weight: 700; margin-top: 2px; color: #f8fafc; }
-</style>
+</script>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <div class="brand">
-        <span class="float-emblem"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="RBVIV Center-Diamond V-Prism Emblem">
-  <defs>
-    <linearGradient id="hdr-wingL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0EA5E9"/>
-      <stop offset="100%" stop-color="#1E3A8A"/>
-    </linearGradient>
-    <linearGradient id="hdr-wingR" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#0F172A"/>
-    </linearGradient>
-    <filter id="hdr-glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#38BDF8" flood-opacity="0.45"/>
-    </filter>
-  </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
-  <polygon points="11,14 23,14 32,46 26,52" fill="url(#hdr-wingL)"/>
-  <polygon points="53,14 41,14 32,46 38,52" fill="url(#hdr-wingR)"/>
-  <polygon points="26,52 32,46 38,52 32,57" fill="#38BDF8"/>
-  <polygon points="32,15 40,25 32,35 24,25" fill="#38BDF8" filter="url(#hdr-glow)"/>
-  <polygon points="32,19 36.5,25 32,31 27.5,25" fill="#E0F2FE"/>
-</svg></span>
-        <div>
-          <div style="font-weight:800;font-size:16px;letter-spacing:0.02em;">RBVIV SYSTEMS</div>
-          <div style="font-size:12.5px;color:var(--muted);">Deterministic B2B Quant &amp; Agent-Payable Infrastructure</div>
-        </div>
-      </div>
-      <nav class="nav-links" aria-label="Hub navigation">
-        <a href="./index.html">Interactive Calculator</a>
-        <a href="./agent-readiness.html">Agent-Readiness &amp; MCP</a>
-        <a href="./llms.txt">llms.txt</a>
-      </nav>
-    </header>
+<main>
+<div id="rbviv-quick-presets" role="region" aria-label="Instant scenario presets" style="margin:12px auto;max-width:1100px;padding:10px 14px;border:1px solid #334155;border-radius:8px;background:#111827;color:#f8fafc;">
+  <span style="font-size:12px;font-weight:600;margin-right:8px;color:#93c5fd;">&lt;1s Presets:</span>
+  <button type="button" class="rbviv-preset-btn" data-preset='{"shQty": "99", "otherQty": "0", "askPx": "9.80", "floorPx": "9.95", "ceilPx": "10.95"}' style="margin:4px 6px 4px 0;padding:6px 12px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#e2e8f0;font-size:13px;cursor:pointer;">Quick Preset: 99-Share Odd-Lot Tender</button>
+  <button type="button" class="rbviv-preset-btn" data-preset='{"shQty": "99", "otherQty": "0", "askPx": "1.95", "floorPx": "2.05", "ceilPx": "2.35"}' style="margin:4px 6px 4px 0;padding:6px 12px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#e2e8f0;font-size:13px;cursor:pointer;">Quick Preset: SEER 99-Share Spread</button>
+</div>
+<script>(function(){var b=document.getElementById('rbviv-quick-presets');if(!b)return;b.addEventListener('click',function(ev){var t=ev.target.closest('.rbviv-preset-btn');if(!t)return;var v=JSON.parse(t.getAttribute('data-preset')||'{}');Object.keys(v).forEach(function(id){var e=document.getElementById(id);if(!e)return;e.value=v[id];e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));});});})();</script>
 
-    <section class="hero">
-      <span class="badge">EVENT-DRIVEN ALPHA • ODD-LOT TENDERS / SPIN-OFFS / COT</span>
-      <h1>Special Situations EDGAR & COT Catalyst Command Center</h1>
-      <p>Size odd-lot tender proration spreads, Form 10-12B spin-off catalysts, and CFTC COT positioning extremes before consensus.</p>
-    </section>
-
-    <section class="preset-bar" aria-label="Load Real-World Scenario Presets">
-      <div class="preset-header">1-Click Load Real-World Scenario (Zero Manual Entry Required)</div>
-      <div class="preset-pills" id="presetPills">
-          <button type="button" class="preset-pill active" data-preset-idx="0">99-Share Odd-Lot Tender Desk ($14 Spread • 18/yr)</button>
-          <button type="button" class="preset-pill" data-preset-idx="1">Spin-Off & 13D Catalyst Sleeve ($26 Spread • 24/yr)</button>
-          <button type="button" class="preset-pill" data-preset-idx="2">Family Office Multi-Strategy ($35 Spread • 40/yr)</button>
-      </div>
-      <div class="preset-note" id="presetNote">SC TO-I issuer tenders with <100-share proration waivers screened automatically.</div>
-    </section>
-
-    <main class="grid">
-      <section class="card" aria-label="Interactive Parameters">
-        <h2>Interactive Scenario Parameters</h2>
-          <div class="control">
-            <div class="control-top">
-              <label for="rng-tenderSpreadUsd">Gross Per-Share Tender / Arbitrage Spread ($)</label>
-              <input id="num-tenderSpreadUsd" type="number" min="1" max="60" step="1" value="14" aria-label="Gross Per-Share Tender / Arbitrage Spread ($) numeric input"/>
-            </div>
-            <input id="rng-tenderSpreadUsd" type="range" min="1" max="60" step="1" value="14"/>
-          </div>
-          <div class="control">
-            <div class="control-top">
-              <label for="rng-eventsPerYear">Qualified Special-Situation Events Captured / Year</label>
-              <input id="num-eventsPerYear" type="number" min="2" max="80" step="1" value="18" aria-label="Qualified Special-Situation Events Captured / Year numeric input"/>
-            </div>
-            <input id="rng-eventsPerYear" type="range" min="2" max="80" step="1" value="18"/>
-          </div>
-          <div class="control">
-            <div class="control-top">
-              <label for="rng-accountSlots">99-Share Odd-Lot / Catalyst Allocation Units</label>
-              <input id="num-accountSlots" type="number" min="1" max="10" step="1" value="3" aria-label="99-Share Odd-Lot / Catalyst Allocation Units numeric input"/>
-            </div>
-            <input id="rng-accountSlots" type="range" min="1" max="10" step="1" value="3"/>
-          </div>
-        <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0;">
-          Need to run 50 to 50,000 targets automatically? Launch Actor <code>b9zfiNp3oGRTzIfG7</code> in Apify Store with pre-populated sample inputs or call <code>https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/special-situations/ev-score</code>.
-        </p>
-      </section>
-
-      <section class="card" aria-label="Quantified ROI & Executive Brief">
-        <h2>Live Exposure vs. Automated Verification ROI</h2>
-        <div class="kpi-pair">
-          <div class="kpi">
-            <div class="lbl" id="primaryLbl">Quantified Exposure / Opportunity</div>
-            <div class="val danger" id="primaryVal">$0</div>
-          </div>
-          <div class="kpi">
-            <div class="lbl" id="secondaryLbl">Benchmark Remediation / Value</div>
-            <div class="val ok" id="secondaryVal">$0</div>
-          </div>
-        </div>
-
-        <div class="roi-box">
-          <div class="roi-head">
-            <strong style="font-size:14px;">Visual ROI &amp; Risk Comparison Bar</strong>
-            <span class="roi-mult" id="roiBadge">&gt;1,000x Verification ROI</span>
-          </div>
-          <div class="bar-row">
-            <div class="bar-meta">
-              <span>Unverified Statutory Penalty / Fee / Margin Leak</span>
-              <strong id="barRiskTxt">$0</strong>
-            </div>
-            <div class="track"><div class="fill-risk"></div></div>
-          </div>
-          <div class="bar-row" style="margin-bottom:4px;">
-            <div class="bar-meta">
-              <span>RBVIV Automated Check ($0.015 Base USDC x402 API / $0.025 Apify Batch)</span>
-              <strong style="color:var(--accent);">$0.015 – $0.025 (&gt;1,000x ROI)</strong>
-            </div>
-            <div class="track"><div class="fill-api"></div></div>
-          </div>
-        </div>
-
-        <button type="button" class="copy-btn" id="copyBriefBtn">
-          Copy Executive Brief / JSON-LD Fix to Clipboard
-        </button>
-        <pre id="briefPreview" style="margin-top:14px;background:#070c18;border:1px solid var(--border);border-radius:12px;padding:12px;font-size:12px;color:#cbd5e1;overflow-x:auto;white-space:pre-wrap;"></pre>
-      </section>
-    </main>
-  </div>
-
-  <aside class="sticky-drawer" aria-label="3-Path Paid Conversion Drawer">
-    <div class="drawer-inner">
-      <a class="cta-path primary" href="https://console.apify.com/actors/b9zfiNp3oGRTzIfG7/input" target="_blank" rel="noopener">
-        <span class="cta-kicker">Path 1 • Zero-Config Batch</span>
-        <span class="cta-title">Run 1-Click Apify Store Batch Audit ($0.025) →</span>
-      </a>
-      <a class="cta-path" href="./agent-readiness.html#x402-mcp">
-        <span class="cta-kicker">Path 2 • Instant Agent API</span>
-        <span class="cta-title">Query Live $0.015 Base USDC x402 / MCP API →</span>
-      </a>
-      <a class="cta-path" href="mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Implementation%20(special-situations-command-center)&body=Requesting%20fixed-fee%20(%241%2C500-%243%2C500)%20implementation%20scoping%20for%20special-situations-command-center.">
-        <span class="cta-kicker">Path 3 • Enterprise Turnkey</span>
-        <span class="cta-title">Book Fixed-Fee Implementation ($1,500–$3,500) →</span>
-      </a>
+  <h1>RBVIV Systems — Special Situations, SEC Odd-Lot &amp; Float Command Center</h1>
+  <p>Maintained by RBVIV Systems (https://github.com/raybv-iv | https://github.com/raybv-iv). Client-side SEC Rule 13e-4(h)(5) odd-lot non-proration verifier &amp; statutory compliance desk.</p>
+  <div class="card">
+    <h2>SEC Schedule TO-I Odd-Lot Tender Calculator (Preloaded: NASDAQ: SEER $40M Tender, Exp. Dec 29, 2026)</h2>
+    <div class="grid">
+      <div><label for="shQty">Shares to Tender (&lt;=99)</label><input id="shQty" type="number" value="99" /></div>
+      <div><label for="otherQty">Other Accounts Same SSN</label><input id="otherQty" type="number" value="0" /></div>
+      <div><label for="askPx">Entry / Ask Price ($)</label><input id="askPx" type="number" step="0.01" value="1.93" /></div>
+      <div><label for="floorPx">Tender Floor ($)</label><input id="floorPx" type="number" step="0.01" value="2.05" /></div>
+      <div><label for="ceilPx">Tender Ceiling ($)</label><input id="ceilPx" type="number" step="0.01" value="2.35" /></div>
+      <div><label for="brokerSel">Execution Broker</label><select id="brokerSel"><option value="FIDELITY">Fidelity ($0 Reorg Fee)</option><option value="IBKR">Interactive Brokers ($0 Reorg Fee)</option><option value="ETRADE">E*TRADE ($38 Fee - Blocked)</option></select></div>
     </div>
-  </aside>
+    <button id="evalBtn" type="button">Evaluate Odd-Lot Arbitrage</button>
+    <div class="grid rbviv-u-1">
+      <div><label>Gate Status</label><div id="oddStatus" class="kpi rbviv-u-2">APPROVED_GUARANTEED_FLOOR</div></div>
+      <div><label>Capital Outlay</label><div id="oddOutlay" class="kpi">$191.07</div></div>
+      <div><label>Guaranteed Net Floor PnL</label><div id="oddFloor" class="kpi">$11.88</div></div>
+      <div><label>Max Ceiling Net PnL</label><div id="oddCeil" class="kpi">$41.58</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Active Statutory &amp; Regulatory Guardrails</h2>
+    <table>
+      <thead><tr><th>Statute / Rule</th><th>Enforcement Invariant</th></tr></thead>
+      <tbody>
+        <tr><td>17 CFR § 240.13e-4(h)(5)</td><td>Aggregate beneficial ownership across all accounts under one SSN/TIN must remain &lt;= 99 shares; blocks $38-$39 reorganization-fee brokers.</td></tr>
+        <tr><td>S.C. Code Ann. § 30-2-50</td><td>Hard-blocks outbound mail/email solicitation sourced from South Carolina state/county agency portals; routes SC inbound traffic strictly via SEO calculators.</td></tr>
+        <tr><td>S.C. Code Ann. § 27-18-360 &amp; § 33-49-460(F)-(G)</td><td>Enforces &gt;=24-month state escheatment delay; routes B2B recovery to exempt electric co-op patronage credits and 10%-cap TXSB/SCB opt-out bankruptcy courts.</td></tr>
+        <tr><td>19 CFR § 111.36(b)</td><td>Packages CBP IEEPA CAPE CSV &amp; 19 U.S.C. § 1313 drawback tooling strictly as flat-fee B2B diagnostic software with zero customs-broker fee splitting.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div id="rbviv-paid-checkout-mount" data-rbviv-vertical="special_situations"></div>
+<footer>RBVIV Systems (https://github.com/raybv-iv | https://github.com/raybv-iv)</footer>
+</main>
+<script src="assets/engine.js"></script>
+<script src="assets/app.js"></script>
 
-  <script>
-    (function () {
-      const PRESETS = [{"label": "99-Share Odd-Lot Tender Desk ($14 Spread • 18/yr)", "values": {"tenderSpreadUsd": 14, "eventsPerYear": 18, "accountSlots": 3}, "note": "SC TO-I issuer tenders with <100-share proration waivers screened automatically."}, {"label": "Spin-Off & 13D Catalyst Sleeve ($26 Spread • 24/yr)", "values": {"tenderSpreadUsd": 26, "eventsPerYear": 24, "accountSlots": 4}, "note": "Form 10-12B forced-selling dislocations paired with activist 13D cooperation triggers."}, {"label": "Family Office Multi-Strategy ($35 Spread • 40/yr)", "values": {"tenderSpreadUsd": 35, "eventsPerYear": 40, "accountSlots": 6}, "note": "Combined CVR milestones, merger-arb spreads, and CFTC COT 98th-percentile hedges."}];
-      const INPUT_IDS = ["tenderSpreadUsd", "eventsPerYear", "accountSlots"];
-      const HUB_SLUG = "special-situations-command-center";
-      const ACTOR_ID = "b9zfiNp3oGRTzIfG7";
-      const X402_URL = "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/special-situations/ev-score";
-
-      function fmtMoney(sym, n) {
-        return sym + Math.round(n).toLocaleString("en-US");
-      }
-
-      function readValues() {
-        const out = {};
-        INPUT_IDS.forEach(function (id) {
-          const el = document.getElementById("num-" + id);
-          out[id] = Number(el ? el.value : 0);
-        });
-        return out;
-      }
-
-      function computeAndRender() {
-        const v = readValues();
-        
-          const grossAnnualEv = Math.round(v.tenderSpreadUsd * 99 * v.eventsPerYear * v.accountSlots * 0.82);
-          const terminalReplacementSaved = 24000;
-          const primaryExposure = grossAnnualEv;
-          const conformityCost = terminalReplacementSaved;
-          const primaryLabel = "Modeled Annual Net Catalyst Expected Value";
-          const secondaryLabel = "Legacy Terminal Seat Cost Avoided per Analyst";
-          const currencySym = "$";
-        
-        document.getElementById("primaryLbl").textContent = primaryLabel;
-        document.getElementById("secondaryLbl").textContent = secondaryLabel;
-        document.getElementById("primaryVal").textContent = fmtMoney(currencySym, primaryExposure);
-        document.getElementById("secondaryVal").textContent = fmtMoney(currencySym, conformityCost);
-        document.getElementById("barRiskTxt").textContent = fmtMoney(currencySym, primaryExposure);
-
-        const roiMultiple = Math.max(1000, Math.round(primaryExposure / 25));
-        document.getElementById("roiBadge").textContent =
-          ">" + roiMultiple.toLocaleString("en-US") + "x ROI vs $0.025 Batch Scan";
-
-        const briefPayload = {
-          "@context": "https://schema.org",
-          "@type": "Report",
-          "name": "Special Situations EDGAR & COT Catalyst Command Center — Executive Scenario Brief",
-          "hub": "https://raybv-iv.github.io/special-situations-command-center/",
-          "apifyActorId": ACTOR_ID,
-          "x402Endpoint": X402_URL,
-          "inputs": v,
-          "metrics": {
-            "primaryMetric": primaryLabel,
-            "primaryAmount": fmtMoney(currencySym, primaryExposure),
-            "secondaryMetric": secondaryLabel,
-            "secondaryAmount": fmtMoney(currencySym, conformityCost),
-            "unitVerificationCostUsd": 0.015,
-            "batchAuditCostUsd": 0.025
-          }
-        };
-        document.getElementById("briefPreview").textContent = JSON.stringify(briefPayload, null, 2);
-      }
-
-      INPUT_IDS.forEach(function (id) {
-        const rng = document.getElementById("rng-" + id);
-        const num = document.getElementById("num-" + id);
-        rng.addEventListener("input", function () {
-          num.value = rng.value;
-          computeAndRender();
-        });
-        num.addEventListener("input", function () {
-          rng.value = num.value;
-          computeAndRender();
-        });
-      });
-
-      const pills = document.querySelectorAll(".preset-pill");
-      pills.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          pills.forEach(function (b) { b.classList.remove("active"); });
-          btn.classList.add("active");
-          const idx = Number(btn.getAttribute("data-preset-idx"));
-          const preset = PRESETS[idx];
-          if (preset) {
-            Object.keys(preset.values).forEach(function (k) {
-              const r = document.getElementById("rng-" + k);
-              const n = document.getElementById("num-" + k);
-              if (r && n) {
-                r.value = preset.values[k];
-                n.value = preset.values[k];
-              }
-            });
-            document.getElementById("presetNote").textContent = preset.note;
-            computeAndRender();
-          }
-        });
-      });
-
-      document.getElementById("copyBriefBtn").addEventListener("click", function () {
-        const txt = document.getElementById("briefPreview").textContent;
-        const btn = document.getElementById("copyBriefBtn");
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(txt);
-        }
-        btn.textContent = "Copied Executive Brief + JSON-LD to Clipboard!";
-        setTimeout(function () {
-          btn.textContent = "Copy Executive Brief / JSON-LD Fix to Clipboard";
-        }, 2200);
-      });
-
-      computeAndRender();
-    })();
-  </script>
+<nav class="rbviv-suite-bar" aria-label="RBVIV Systems APIs and Voice Briefing"><div class="rbviv-suite-links"><span>RBVIV Systems (index):</span><a href="https://x402-edgar-fda-mcp.rbviv-x402.workers.dev">x402 Regulatory MCP</a><a href="https://apify.com/rbviv-systems/sec-edgar-openfda-mcp">SEC and FDA Actor</a><a href="https://apify.com/rbviv-systems/sec-special-situations-arbitrage">Odd-Lot Screener</a> · <a href="https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor" rel="noopener">WCAG 2.2 &amp; EAA Storefront Auditor ($0.025/page)</a> · <a href="https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes" rel="noopener">CFTC Event-Contract Rule Clash Scanner ($0.03/event)</a> · <a href="https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene" rel="noopener">IPv4 ARIN Pre-Escrow Hygiene Auditor ($0.03/block)</a><a href="https://github.com/raybv-iv">GitHub Hub</a></div><div class="rbviv-voice-controls"><button type="button" class="rbviv-voice-btn" data-rbviv-voice="speak">Audio Briefing</button><button type="button" class="rbviv-voice-btn" data-rbviv-voice="stop">Stop</button></div></nav>
+<script src="assets/voice-walkthrough.js" defer></script>
+<script src="./assets/paid-batch-checkout.js" defer></script>
 </body>
 </html>
