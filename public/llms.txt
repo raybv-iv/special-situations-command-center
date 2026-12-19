@@ -1,15 +1,6 @@
-# Special Situations EDGAR & COT Catalyst Command Center — RBVIV Systems
-> Size odd-lot tender proration spreads, Form 10-12B spin-off catalysts, and CFTC COT positioning extremes before consensus.
-
-## Canonical Interactive & Machine Endpoints
-- Interactive Scenario Calculator: https://raybv-iv.github.io/special-situations-command-center/
-- Agent-Readiness, JSON-LD & MCP Spec: https://raybv-iv.github.io/special-situations-command-center/agent-readiness.html
-- Companion Apify Store PPE Actor (b9zfiNp3oGRTzIfG7): https://console.apify.com/actors/b9zfiNp3oGRTzIfG7/input
-- Live Base USDC x402 API ($0.015/call): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/special-situations/ev-score
-- Turnkey Enterprise Implementation ($1,500-$3,500): mailto:ops@rbviv-x402.workers.dev
-
-## Included Zero-Friction Capabilities
-- 3 real-world 1-click buyer presets with live sensitivity sliders
-- >1,000x ROI risk-versus-verification benchmark bar
-- 1-click JSON-LD / executive brief clipboard export
-- Direct MCP server bridge via `@apify/actors-mcp-server --actors b9zfiNp3oGRTzIfG7`
+# RBVIV Systems — Special Situations & Odd-Lot Command Center
+Contact: https://github.com/raybv-iv
+- Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
+- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
+- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
+- UCP Discovery: https://raybv-iv.github.io/special-situations-command-center/.well-known/ucp.json
